@@ -21,5 +21,9 @@ jpf-core $ ant clean build
 ```
 
 ```java
-jpf-core $ ant clean build
+jpf-nhandler $ ant clean build
+```
+
+```java
+jpf-android $ ant clean build
 ```
