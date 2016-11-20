@@ -98,7 +98,11 @@ tree -C -L 2
 ```
 
 ### Download Old version Android SDK
-	
+```java
+wget https://dl.google.com/android/repository/android-19_r02.zip
+wget http://dl.google.com/android/android-sdk_r22.6.2-linux.tgz
+tar -zxvf  android-sdk_r22.6.2-linux.tgz 
+```
 Manual download
 
 As not every package (especially the old ones) is listed when you do android sdk list, you can also download things manually. You can manually open the XML file that is shown when during android sdk list - https://dl.google.com/android/repository/repository-11.xml
