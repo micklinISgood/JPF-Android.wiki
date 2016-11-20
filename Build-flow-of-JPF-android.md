@@ -96,3 +96,8 @@ tree -C -L 2
     ├── src
     └── tools
 ```
+
+### Download Android SDK
+```java
+wget https://dl-ssl.google.com/android/repository/android-19_r02.zip
+```
