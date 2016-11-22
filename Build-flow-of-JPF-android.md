@@ -105,3 +105,7 @@ projects $ tree -C -L 2
 
 ```
 
+### Run jpf after compiled app
+```java
+Calculator $ java -jar ../../jpf-core/build/RunJPF.jar +info +log src/TestCalculator_Exception.jpf
+``` 
