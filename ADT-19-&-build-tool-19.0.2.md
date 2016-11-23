@@ -15,6 +15,13 @@ sudo add-apt-repository ppa:webupd8team/java
 sudo apt-get update
 sudo apt-get install oracle-java7-installer
 ```
+
+### set Android home
+```java
+vim /.bashrc
+export ANDROID_HOME=/path to sdk/
+source /.bashrc
+```
 ### Download Old version Android SDK
 ```java
 wget https://dl.google.com/android/repository/android-19_r02.zip
