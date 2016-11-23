@@ -1,6 +1,6 @@
-sudo apt-get install openjdk-7-jre 
-It could be done like this:
 
+
+It could be done like this:
 Remove the link:
 sudo update-alternatives --remove "java" "/usr/lib/jvm/jdk[version]/bin/java"    
 sudo update-alternatives --remove "javac" "/usr/lib/jvm/jdk[version]/bin/javac"    
@@ -8,6 +8,13 @@ sudo update-alternatives --remove "javaws" "/usr/lib/jvm/jdk[version]/bin/javaws
 Then, remove the package in the /usr/lib/jvm:
 sudo rm -r /usr/lib/jvm/jdk[version]
 
+###Install java 7 apt-get
+```java
+sudo apt-get install python-software-properties
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get update
+sudo apt-get install oracle-java7-installer
+```
 ### Download Old version Android SDK
 ```java
 wget https://dl.google.com/android/repository/android-19_r02.zip
