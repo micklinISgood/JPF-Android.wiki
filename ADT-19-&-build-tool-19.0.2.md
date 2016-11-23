@@ -1,3 +1,5 @@
+sudo apt-get install openjdk-7-jre 
+
 ### Download Old version Android SDK
 ```java
 wget https://dl.google.com/android/repository/android-19_r02.zip
