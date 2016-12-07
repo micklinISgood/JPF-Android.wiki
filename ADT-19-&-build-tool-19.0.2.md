@@ -1,5 +1,5 @@
 
-
+[tutorial](http://askubuntu.com/questions/318246/complete-installation-guide-for-android-sdk-adt-bundle-on-ubuntu)
 It could be done like this:
 Remove the link:
 sudo update-alternatives --remove "java" "/usr/lib/jvm/jdk[version]/bin/java"    
