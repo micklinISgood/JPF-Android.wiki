@@ -3,11 +3,15 @@ brew install gradle
 bash gradlew build
 ```
 
-Download android sdk
+Download android sdk via android studio  & get your user path
 ```
-https://developer.android.com/sdk/older_releases.html
+/Users/micklin/Library/Android/sdk
+```
+add to ~/.bash_profile
+```java
+export ANDROID_HOME=/Users/micklin/Library/Android/sdk/
+export PATH=$PATH:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools:$ANDROID_HOME/build-tools
 ```
 
-export ANDROID_HOME=~/android-sdks/
-export PATH=$PATH:$ANDROID_HOME/tools:$ANDROID_HOME/platform-tools:$ANDROID_HOME/build-tools
+
 
