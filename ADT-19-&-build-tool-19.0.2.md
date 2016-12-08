@@ -1,10 +1,14 @@
 
 [tutorial](http://askubuntu.com/questions/318246/complete-installation-guide-for-android-sdk-adt-bundle-on-ubuntu)
+
+###Reomove Java
 It could be done like this:
 Remove the link:
+```java
 sudo update-alternatives --remove "java" "/usr/lib/jvm/jdk[version]/bin/java"    
 sudo update-alternatives --remove "javac" "/usr/lib/jvm/jdk[version]/bin/javac"    
 sudo update-alternatives --remove "javaws" "/usr/lib/jvm/jdk[version]/bin/javaws"
+```
 Then, remove the package in the /usr/lib/jvm:
 sudo rm -r /usr/lib/jvm/jdk[version]
 
