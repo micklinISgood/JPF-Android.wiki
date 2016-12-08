@@ -1,4 +1,7 @@
-Under Window -> Preferences -> Android -> DDMS:
-
-Set Base local debugger port to "8601"
-Check the box that says "Use ADBHOST" and the value should be "127.0.0.1"
+DDMS ERROR
+```
+adb devices
+adb connect localhost:5558
+adb shell
+logcat
+```
