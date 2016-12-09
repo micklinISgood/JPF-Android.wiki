@@ -1,9 +1,10 @@
 RSSReader
 ```java
 cd Applications/RSSReader
-java -jar ../../jpf-core/build/RunJPF.jar +info +log src/TestRSS.jpf
+java -jar ../../jpf-core/build/RunJPF.jar +info +log src/TestRSS.jpf >> log
 ```
 jpf not start yet
+cat log
 ```
 [INFO] not a valid source root: /Users/micklin/Documents/jpf-android/jpf-android/src/examples
 [INFO] watching for autoload annotation @gov.nasa.jpf.Const
