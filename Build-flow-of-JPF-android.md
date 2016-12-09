@@ -135,3 +135,20 @@ projects $ tree -C -L 2
 ```java
 Calculator $ java -jar ../../jpf-core/build/RunJPF.jar +info +log src/TestCalculator_Exception.jpf
 ``` 
+###Common errors:
+```java
+[INFO] BFS Search
+[INFO] VMListener added: gov.nasa.jpf.report.Statistics@2ef9b8bc
+[INFO] SearchListener added: gov.nasa.jpf.report.Statistics@2ef9b8bc
+[INFO] VMListener added: gov.nasa.jpf.vm.JVMForwarder@35fb3008
+[INFO] SearchListener added: gov.nasa.jpf.vm.JVMForwarder@35fb3008
+[INFO] VMListener added: gov.nasa.jpf.jvm.InjectMainListener@7225790e
+[INFO] SearchListener added: gov.nasa.jpf.jvm.InjectMainListener@7225790e
+[INFO] VMListener added: gov.nasa.jpf.listener.CoverageAnalyzer@54a097cc
+[INFO] SearchListener added: gov.nasa.jpf.listener.CoverageAnalyzer@54a097cc
+[SEVERE] cannot load system class java.lang.reflect.AnnotatedElement
+```
+#### Solution
+```
+setjdk 1.7
+```
