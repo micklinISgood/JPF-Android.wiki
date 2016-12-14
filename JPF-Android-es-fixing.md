@@ -1,3 +1,9 @@
+nhandler
+```sql
+<jar whenmanifestonly="skip">
+```
+When there is no file to archive, ant will skip
+
 RSSReader
 ```java
 cd Applications/RSSReader
