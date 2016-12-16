@@ -1,3 +1,4 @@
+```java
 [INFO] not a valid source root: /home/jiayu/projects/jpf-android/jpf-android/src/examples
 [INFO] watching for autoload annotation @gov.nasa.jpf.Const
 [INFO] watching for autoload annotation @gov.nasa.jpf.NonNull
@@ -125,3 +126,4 @@ max memory:         114MB
 loaded code:        classes=189,methods=3945
 
 ====================================================== search finished: 12/15/16 9:32 PM
+```
