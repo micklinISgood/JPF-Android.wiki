@@ -1,7 +1,12 @@
 # App Demo Video
 [![demo](https://img.youtube.com/vi/-8uCbLmeoP4/0.jpg)](https://www.youtube.com/watch?v=-8uCbLmeoP4)
 
-## NullPointerException [git commit id](https://github.com/micklinISgood/linkus/commit/dd5d277e7de4dfc826002105c5e965aaf40338e6)
+## NullPointerException 
+####[git commit id dd5d277](https://github.com/micklinISgood/linkus/commit/dd5d277e7de4dfc826002105c5e965aaf40338e6)
+Revert
+```java
+git checkout dd5d277
+```
 ```java
 12-17 11:54:59.454  2901  2901 E AndroidRuntime: FATAL EXCEPTION: main
 12-17 11:54:59.454  2901  2901 E AndroidRuntime: Process: com.example.linkusv1, PID: 2901
