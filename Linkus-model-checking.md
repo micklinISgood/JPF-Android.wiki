@@ -2,8 +2,7 @@
 [![demo](https://img.youtube.com/vi/-8uCbLmeoP4/0.jpg)](https://www.youtube.com/watch?v=-8uCbLmeoP4)
 
 ## NullPointerException 
-####[git commit id dd5d277](https://github.com/micklinISgood/linkus/commit/dd5d277e7de4dfc826002105c5e965aaf40338e6)
-Revert
+#### Revert to [git commit id dd5d277](https://github.com/micklinISgood/linkus/commit/dd5d277e7de4dfc826002105c5e965aaf40338e6)
 ```java
 git checkout dd5d277
 ```
