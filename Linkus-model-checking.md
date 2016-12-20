@@ -34,7 +34,7 @@ git checkout dd5d277
 ```
 
 
-## null location
+## Null location
 ```java
 12-20 18:46:05.906  2049  2049 W ContentTaskController: Invalid task was provided to stopTracking.
 12-20 18:46:05.922  2049  2049 E NetworkScheduler.ATC: Provided calling package not found: com.google.android.apps.photos
