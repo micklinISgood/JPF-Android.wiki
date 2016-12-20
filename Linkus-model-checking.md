@@ -75,7 +75,7 @@ git checkout dd5d277
 ```
 
 ## Incorrect json
-(https://github.com/micklinISgood/linkus/commit/dd5d277e7de4dfc826002105c5e965aaf40338e6)
+#### Revert to [git commit id bf94ea2](https://github.com/micklinISgood/linkus/commit/bf94ea2a1b34b3323f78515b43c2d6f8bd9b4895)
 ```java
 git checkout bf94ea2
 ```
