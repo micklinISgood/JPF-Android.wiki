@@ -43,6 +43,7 @@ Sr.No.|	Exception & Description
 Following is the list of Java Checked Exceptions Defined in java.lang.
 
 Sr.No.	|Exception & Description
+---|---
 1|	ClassNotFoundException
  |Class not found.
 2|	CloneNotSupportedException
