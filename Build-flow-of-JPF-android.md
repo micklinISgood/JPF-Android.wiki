@@ -34,6 +34,8 @@ function setjdk() {
 ####Usage:
 ```java
 $ setjdk 1.7
+sudo apt-get install oracle-java7-set-default
+
 ```
 
 ```java
