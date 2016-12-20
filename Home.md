@@ -15,5 +15,22 @@ sudo update-alternatives --install /usr/bin/java java /media/mydisk/jdk/bin/java
 
 # Setting the new alternative as default for "java".
 sudo update-alternatives --config java
+
+```
+```java
+micklin@ubuntu:/usr/lib/jvm$ sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk1.7.0_01/bin/java 1
+micklin@ubuntu:/usr/lib/jvm$ sudo update-alternatives --config java
+There are 3 choices for the alternative java (providing /usr/bin/java).
+
+  Selection    Path                                     Priority   Status
+------------------------------------------------------------
+  0            /usr/lib/jvm/java-8-oracle/jre/bin/java   1081      auto mode
+* 1            /usr/lib/jvm/java-7-oracle/jre/bin/java   1         manual mode
+  2            /usr/lib/jvm/java-8-oracle/jre/bin/java   1081      manual mode
+  3            /usr/lib/jvm/jdk1.7.0_01/bin/java         1         manual mode
+
+Press <enter> to keep the current choice[*], or type selection number: 3
+update-alternatives: using /usr/lib/jvm/jdk1.7.0_01/bin/java to provide /usr/bin/java (java) in manual mode
+
 ```
 
