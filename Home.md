@@ -18,7 +18,7 @@ sudo update-alternatives --config java
 
 ```
 ```java
-micklin@ubuntu:/usr/lib/jvm$ sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk1.7.0_01/bin/java 1
+micklin@ubuntu:/usr/lib/jvm$ sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk1.7.0_01/jre/bin/java 1
 micklin@ubuntu:/usr/lib/jvm$ sudo update-alternatives --config java
 There are 3 choices for the alternative java (providing /usr/bin/java).
 
