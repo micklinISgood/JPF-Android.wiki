@@ -39,50 +39,16 @@ sudo apt-get install oracle-java7-set-default
 ```
 
 ```java
-micklin@ubuntu:/usr/lib/jvm$ tree -C -L 2
+micklin@ubuntu:/usr/lib/jvm$ tree -C -L 1
 .
-├── default-java -> java-1.8.0-openjdk-amd64
-├── java-1.8.0-openjdk-amd64 -> java-8-openjdk-amd64
-├── java-7-oracle
-│   ├── bin
-│   ├── COPYRIGHT
-│   ├── db
-│   ├── include
-│   ├── jre
-│   ├── lib
-│   ├── LICENSE
-│   ├── man
-│   ├── README.html
-│   ├── release
-│   ├── src.zip
-│   ├── THIRDPARTYLICENSEREADME-JAVAFX.txt
-│   └── THIRDPARTYLICENSEREADME.txt
-├── java-8-oracle
-│   ├── bin
-│   ├── COPYRIGHT
-│   ├── db
-│   ├── include
-│   ├── javafx-src.zip
-│   ├── jre
-│   ├── lib
-│   ├── LICENSE
-│   ├── man
-│   ├── README.html
-│   ├── release
-│   ├── src.zip
-│   ├── THIRDPARTYLICENSEREADME-JAVAFX.txt
-│   └── THIRDPARTYLICENSEREADME.txt
-└── jre1.7.0_01
-    ├── bin
-    ├── COPYRIGHT
-    ├── lib
-    ├── LICENSE
-    ├── man
-    ├── plugin
-    ├── README
-    ├── release
-    ├── THIRDPARTYLICENSEREADME.txt
-    └── Welcome.html
+├── Applications
+├── jpf-android
+├── jpf-core
+├── jpf-nhandler
+├── LICENSE
+├── Papers
+└── README.md
+
 
 ```
 ### set jpf site properties
