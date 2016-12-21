@@ -13,6 +13,9 @@ You can do this with sudo update-alternatives :
 # Adding a new alternative for "java".
 sudo update-alternatives --install /usr/bin/java java /media/mydisk/jdk/bin/java 1
 
+# remove 
+sudo update-alternatives --remove java /media/mydisk/jdk/bin/java
+
 # Setting the new alternative as default for "java".
 sudo update-alternatives --config java
 
