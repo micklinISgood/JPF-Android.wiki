@@ -6,9 +6,9 @@ java -jar ../../jpf-core/build/RunJPF.jar +info +log src/TestException.jpf
 ```
 
 ## NullPointerException 
-#### Revert to [git commit id dd5d277](https://github.com/micklinISgood/linkus/commit/dd5d277e7de4dfc826002105c5e965aaf40338e6)
+#### Revert to [git commit id e11ebdc](https://github.com/micklinISgood/linkus/commit/e11ebdcdd7becf3e912b79c9ccc8e4ddf8c08ccb)
 ```java
-git checkout dd5d277
+git checkout e11ebdc 
 ```
 ```java
 12-17 11:54:59.454  2901  2901 E AndroidRuntime: FATAL EXCEPTION: main
