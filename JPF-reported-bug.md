@@ -127,3 +127,128 @@ loaded code:        classes=189,methods=3945
 
 ====================================================== search finished: 12/15/16 9:32 PM
 ```
+
+## null string path
+```java
+[INFO] not a valid source root: /home/jiayu/projects/jpf-android/jpf-android/src/examples
+[INFO] watching for autoload annotation @gov.nasa.jpf.Const
+[INFO] watching for autoload annotation @gov.nasa.jpf.NonNull
+[WARNING] unknown classpath element: /home/jiayu/projects/jpf-android/jpf-android/build/examples
+[WARNING] unknown classpath element: /home/jiayu/projects/jpf-android/jpf-nhandler/build/jpf-nhandler-classes.jar
+[INFO] collected system classpath: /home/jiayu/projects/jpf-android/jpf-android/../Applications/linkus/bin/classes:/home/jiayu/projects/jpf-android/jpf-android/../Applications/linkus/libs:/home/jiayu/projects/jpf-android/jpf-android/../Applications/linkus/libs/EvalEx-1.0.jar:/home/jiayu/projects/jpf-android/jpf-android/build/jpf-android-classes.jar:/home/jiayu/projects/jpf-android/jpf-android/lib/android.jar:/home/jiayu/projects/jpf-android/jpf-nhandler/build/examples:/home/jiayu/projects/jpf-android/jpf-core/build/jpf-classes.jar:/home/jiayu/projects/jpf-android/jpf-core/build/examples:/home/jiayu/Desktop/jdk1.7.0_01/jre/lib/resources.jar:/home/jiayu/Desktop/jdk1.7.0_01/jre/lib/rt.jar:/home/jiayu/Desktop/jdk1.7.0_01/jre/lib/jsse.jar:/home/jiayu/Desktop/jdk1.7.0_01/jre/lib/jce.jar:/home/jiayu/Desktop/jdk1.7.0_01/jre/lib/charsets.jar
+[INFO] BFS Search
+[INFO] VMListener added: gov.nasa.jpf.report.Statistics@43f3bb61
+[INFO] SearchListener added: gov.nasa.jpf.report.Statistics@43f3bb61
+[INFO] VMListener added: gov.nasa.jpf.vm.JVMForwarder@54334eca
+[INFO] SearchListener added: gov.nasa.jpf.vm.JVMForwarder@54334eca
+[INFO] VMListener added: gov.nasa.jpf.jvm.InjectMainListener@7479daf5
+[INFO] SearchListener added: gov.nasa.jpf.jvm.InjectMainListener@7479daf5
+[INFO] VMListener added: gov.nasa.jpf.listener.CoverageAnalyzer@6c164690
+[INFO] SearchListener added: gov.nasa.jpf.listener.CoverageAnalyzer@6c164690
+[INFO] main() method injected into class: com.example.linkusv1.MainActivity
+JavaPathfinder v7.0 (rev ${version}) - (C) RIACS/NASA Ames Research Center
+
+
+====================================================== system under test
+com.example.linkusv1.MainActivity.main()
+
+====================================================== search started: 12/20/16 7:25 PM
+[INFO] ServiceManager: Starting up the Android ServiceManager...0
+Project path: /home/jiayu/projects/jpf-android/jpf-android/../Applications/linkus
+Detected ANT Project
+[INFO] AndroidManifestParser: Manifest parsed successfully
+[INFO] PackageManager: Ready!
+[INFO] Context: Creating new Context.
+[INFO] ActivityManager: Ready!
+[INFO] WindowManager: Ready!
+[INFO] ConnectivityManager: Ready!
+[INFO] Context: sendStickyBroadcast(intent=Intent { act=android.intent.action.BATTERY_CHANGED flg=0x60000000 (has extras) })
+[INFO] ActivityManager: Broadcast Intent { act=android.intent.action.BATTERY_CHANGED flg=0x60000000 (has extras) } ordered=false sticky=true permission=null
+[INFO] BatteryService: Ready!
+[INFO] ActivityThread: Starting up...
+[INFO] Looper: Preparing Looper
+[INFO] ScriptEnvironment: Ready!
+[INFO] SearchListener added: gov.nasa.jpf.util.StateExtensionListener@4e885ea3
+[INFO] ScriptEnvironment: Running script /home/jiayu/projects/jpf-android/jpf-android/../Applications/linkus/src/TestLinkus.es
+[WARNING] ChecklistManager: Checklist verification not active.
+[WARNING] Handler: The following Handler class should be static or leaks might occur: android.app.ActivityThread.H
+[INFO] ActivityThread: Ready!
+[INFO] Looper: Starting Looper
+[INFO] MessageQueue: *************** MSG #: 0 eventID:0 pathID:01
+[INFO] ActivityThread: Processing message BIND_APPLICATION
+[INFO] Context: Creating new Context.
+[INFO] Context: Setting up Context with Resources=android.content.res.Resources@41728
+[INFO] JPF_MessageQueue: *************** MSG #:1 eventID:1 pathID:0 action:@startIntent.setComponent("com.example.linkusv1.MainActivity")
+[INFO] JPF_MessageQueue: Processing action "setComponent" on "@startIntent" on Window "default"
+[INFO] JPF_MessageQueue: *************** MSG #:2 eventID:2 pathID:0 action:startActivity("@startIntent")
+[INFO] JPF_MessageQueue: Processing action "startActivity" on "null" on Window "default"
+[INFO] ActivityManager: Scheduling launch of Activity "com.example.linkusv1.MainActivity"
+[INFO] MessageQueue: *************** MSG #: 3 eventID:2 pathID:01
+[INFO] ActivityThread: Processing message LAUNCH_ACTIVITY
+TESTINGnull
+[INFO] Activity: Constucting Activity com.example.linkusv1.MainActivity
+[INFO] ActivityThread: Performing launch of ActivityRecord{no component name}
+[INFO] Context: Creating new Context.
+[INFO] Context: Setting up Context with Resources=android.content.res.Resources@41728
+[INFO] Activity: com.example.linkusv1.MainActivity.attach()
+[INFO] Window: Creating new Window for com.example.linkusv1.MainActivity
+[INFO] Window: Creating new LayouInflator
+[INFO] Context: getSystemService(name=layout_inflater)
+[INFO] Activity: com.example.linkusv1.MainActivity.onCreate()
+[INFO] Loaded layout file /home/jiayu/projects/jpf-android/jpf-android/../Applications/linkus/res/layout/activity_main.xml
+[WARNING] LayoutInflator could not find ViewID for: linearlayout_484873262
+[WARNING] LayoutInflator could not find ViewID for: linearlayout_887430306
+java.lang.RuntimeException: Unable to start activity ComponentInfo{com.example.linkusv1/com.example.linkusv1.MainActivity}: java.lang.NullPointerException: Calling 'getPath()Ljava/lang/String;' on null object
+	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:1222)
+	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:1245)
+	at android.app.ActivityThread.access$400(ActivityThread.java:97)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:642)
+	at android.os.Handler.dispatchMessage(Handler.java:53)
+	at android.os.Looper.loop(Looper.java:103)
+	at android.app.ActivityThread.main(ActivityThread.java:2199)
+	at android.os.ServiceManager.start(ServiceManager.java:73)
+	at com.example.linkusv1.MainActivity.main(MainActivity.java:0)
+Caused by: java.lang.NullPointerException: Calling 'getPath()Ljava/lang/String;' on null object
+	at android.app.SharedPreferencesImpl.makeBackupFile(SharedPreferencesImpl.java:135)
+	at android.app.SharedPreferencesImpl.<init>(SharedPreferencesImpl.java:73)
+	at android.app.ContextImpl.getSharedPreferences(ContextImpl.java:307)
+	at android.content.ContextWrapper.getSharedPreferences(ContextWrapper.java:153)
+	at android.preference.PreferenceManager.getDefaultSharedPreferences(PreferenceManager.java:366)
+	at com.example.linkusv1.MainActivity.onCreate(MainActivity.java:73)
+	at android.app.Activity.performCreate(Activity.java:1838)
+	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:361)
+	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:1188)
+	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:1245)
+	at android.app.ActivityThread.access$400(ActivityThread.java:97)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:642)
+	at android.os.Handler.dispatchMessage(Handler.java:53)
+	at android.os.Looper.loop(Looper.java:103)
+	at android.app.ActivityThread.main(ActivityThread.java:2199)
+	at android.os.ServiceManager.start(ServiceManager.java:73)
+	at com.example.linkusv1.MainActivity.main(MainActivity.java:0)
+
+====================================================== coverage statistics
+
+-------------------------------------------- class coverage ------------------------------------------------
+bytecode            line                basic-block         branch              methods             location
+------------------------------------------------------------------------------------------------------------
+
+------------------------------------------------------------------------------------------------------------
+ -                   -                   -                   -                   -                   -                 total
+
+====================================================== results
+no errors detected
+
+====================================================== statistics
+elapsed time:       00:00:01
+states:             new=1,visited=0,backtracked=1,end=1
+search:             maxDepth=1,constraints=0
+choice generators:  thread=1 (signal=0,lock=1,sharedRef=0,threadApi=0,reschedule=0), data=0
+heap:               new=2856,released=436,maxLive=0,gcCycles=1
+instructions:       26893
+max memory:         90MB
+loaded code:        classes=190,methods=3899
+
+====================================================== search finished: 12/20/16 7:25 PM
+
+```
